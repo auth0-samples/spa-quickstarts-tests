@@ -4,7 +4,7 @@
   "description": "",
   "main": "codecept",
   "devDependencies": {
-    "codeceptjs": "^3.5.0",
+    "codeceptjs": "^4.2.6",
     "puppeteer": "^20.9.0"
   },
   "scripts": {
