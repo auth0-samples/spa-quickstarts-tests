@@ -9,5 +9,5 @@ Scenario('Log in using Lock', ({ I }) => {
     I.fillField('input[name="username"]', 'asdasd');
     I.fillField('input[name="password"]', 'asdasd');
     I.click('.auth0-lock-widget-container .auth0-lock-submit');
-    I.retry(2).waitForVisible('#qsLogoutBtn', 5);
+    I.waitForVisible('#qsLogoutBtn', 15);
 });

@@ -4,11 +4,8 @@
   "description": "",
   "main": "codecept",
   "devDependencies": {
-    "codeceptjs": "^3.7.9",
+    "codeceptjs": "^4.2.6",
     "puppeteer": "^20.9.0"
-  },
-  "overrides": {
-    "axios": "^1.20.0"
   },
   "scripts": {
     "test": "./node_modules/.bin/codeceptjs run-multiple --all --steps"
